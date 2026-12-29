@@ -1,7 +1,7 @@
 ! Title: Custom Blocklist
 ! Description: Strict mode (No includes). Keywords: facebook, messenger, instagram, youtube, spotify, twitter
-! Count: 706
-! Updated: Mon Dec 28 03:45:00 UTC 2026
+! Count: 722
+! Updated: Tue Dec 29 05:09:16 UTC 2026
 
 |adeventtracker.spotify.com @ads^
 |adstudio-assets.scdn.co @ads^
@@ -12,8 +12,15 @@
 |fbcdn-a.akamaihd.net^
 |heads-ak-spotify-com.akamaized.net^
 |heads4-ak-spotify-com.akamaized.net^
+|jnn-pa.googleapis.com^
+|o30969.ingest.us.sentry.io @ads @telemetry^
 |spotify.map.fastly.net^
 |spotify.map.fastlylb.net^
+|wide-youtube.l.google.com^
+|youtube-ui.l.google.com^
+|youtube.googleapis.com^
+|youtubeembeddedplayer.googleapis.com^
+|youtubei.googleapis.com^
 |yt3.googleusercontent.com^
 ||aboutfacebook.com^
 ||accessfacebookfromschool.com^
@@ -524,7 +531,6 @@
 ||vine.co^
 ||web-instagram.net^
 ||whyfacebook.com^
-||wide-youtube.l.google.com^
 ||withyoutube.com^
 ||workplace.com^
 ||workplaceusecases.com^
@@ -538,7 +544,6 @@
 ||youtu.be^
 ||youtube-3rd-party.com^
 ||youtube-nocookie.com^
-||youtube-ui.l.google.com^
 ||youtube.ae^
 ||youtube.al^
 ||youtube.am^
@@ -561,11 +566,16 @@
 ||youtube.co.id^
 ||youtube.co.il^
 ||youtube.co.in^
+||youtube.co.it^
 ||youtube.co.jp^
 ||youtube.co.ke^
 ||youtube.co.kr^
 ||youtube.co.ma^
+||youtube.co.me^
+||youtube.co.ni^
+||youtube.co.nl^
 ||youtube.co.nz^
+||youtube.co.rs^
 ||youtube.co.th^
 ||youtube.co.tz^
 ||youtube.co.ug^
@@ -583,6 +593,7 @@
 ||youtube.com.br^
 ||youtube.com.by^
 ||youtube.com.co^
+||youtube.com.cy^
 ||youtube.com.do^
 ||youtube.com.ec^
 ||youtube.com.ee^
@@ -596,6 +607,7 @@
 ||youtube.com.hr^
 ||youtube.com.jm^
 ||youtube.com.jo^
+||youtube.com.kh^
 ||youtube.com.kw^
 ||youtube.com.lb^
 ||youtube.com.lv^
@@ -629,17 +641,19 @@
 ||youtube.cz^
 ||youtube.de^
 ||youtube.dk^
+||youtube.ec^
 ||youtube.ee^
 ||youtube.es^
 ||youtube.fi^
 ||youtube.fr^
 ||youtube.ge^
-||youtube.googleapis.com^
 ||youtube.gr^
 ||youtube.gt^
 ||youtube.hk^
+||youtube.hn^
 ||youtube.hr^
 ||youtube.hu^
+||youtube.id^
 ||youtube.ie^
 ||youtube.in^
 ||youtube.iq^
@@ -650,6 +664,7 @@
 ||youtube.kr^
 ||youtube.kz^
 ||youtube.la^
+||youtube.li^
 ||youtube.lk^
 ||youtube.lt^
 ||youtube.lu^
@@ -692,8 +707,8 @@
 ||youtube.uy^
 ||youtube.vn^
 ||youtube^
+||youtubebrandcast.com^
 ||youtubeeducation.com^
-||youtubeembeddedplayer.googleapis.com^
 ||youtubefanfest.com^
 ||youtubegaming.com^
 ||youtubego.co.id^
@@ -702,9 +717,10 @@
 ||youtubego.com^
 ||youtubego.id^
 ||youtubego.in^
-||youtubei.googleapis.com^
 ||youtubekids.com^
 ||youtubemobilesupport.com^
+||youtubemusic.com^
+||youtubetv.com^
 ||yt.be^
 ||ytimg.com^
 ||zuckerberg.com^
