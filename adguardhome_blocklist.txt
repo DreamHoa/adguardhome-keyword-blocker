@@ -1,7 +1,7 @@
 ! Title: Custom Blocklist
 ! Description: Strict mode (No includes). Keywords: facebook, messenger, instagram, youtube, spotify, twitter
 ! Count: 723
-! Updated: Thu Dec 31 04:08:57 UTC 2026
+! Updated: Fri Jan  1 04:26:51 UTC 2027
 
 |adeventtracker.spotify.com @ads^
 |ads-api.twitter.com @ads^
